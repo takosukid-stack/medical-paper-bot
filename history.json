@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42219860": {
-      "title": "A randomised study of encorafenib, cetuximab, and FOLFIRI versus FOLFIRI with or without bevacizumab in BRAF V600E-mutant colorectal cancer: BREAKWATER Cohort 3.",
-      "reported_at": "2026-06-01T19:15:35.174797"
-    },
-    "41980235": {
-      "title": "Efficacy of Perioperative Pembrolizumab in Mismatch Repair Deficient/Microsatellite Unstable Localized Colorectal Cancers: Results of the Phase II Trial IMHOTEP.",
-      "reported_at": "2026-06-01T19:15:35.174797"
-    },
-    "42200475": {
-      "title": "Blood-based cell-free DNA and multitarget stool RNA screening tests to detect colorectal cancer: A systematic review.",
-      "reported_at": "2026-06-01T19:15:35.174797"
-    },
-    "42202059": {
-      "title": "Fusobacterium nucleatum Promotes Exosomal LncRNA MANCR Secretion from Colorectal Cancer Cells to Induce PD-L1 Expression in Macrophages.",
-      "reported_at": "2026-06-01T19:15:35.174797"
-    },
-    "42223961": {
-      "title": "Cost-Effectiveness of Fecal Immunochemical Testing Alone vs Co-Testing With Helicobacter pylori Stool Antigen.",
-      "reported_at": "2026-06-01T19:15:35.174797"
-    },
     "41580093": {
       "title": "Updated data from IMbrave050: Adjuvant atezolizumab plus bevacizumab for high-risk hepatocellular carcinoma.",
       "reported_at": "2026-06-02T12:31:59.573284"
@@ -2815,6 +2795,18 @@
     "42685001": {
       "title": "CXXC1-dependent IRF4 activity promotes myeloma cell fitness and sustains lenalidomide resistance.",
       "reported_at": "2026-11-28T03:41:36.394405"
+    },
+    "43077656": {
+      "title": "Randomized Phase II Clinical Trials in Rare Cancer Populations.",
+      "reported_at": "2026-11-29T02:45:54.734173"
+    },
+    "43084288": {
+      "title": "Late Recurrence After Pancreatic Neuroendocrine Tumor Resection and Surveillance Implications.",
+      "reported_at": "2026-11-29T02:45:54.734173"
+    },
+    "43076280": {
+      "title": "CK2 inhibitor CX-4945 targets the EWS-FLI1 signaling network and shows anti-tumor activity in preclinical models of metastatic Ewing Sarcoma.",
+      "reported_at": "2026-11-29T02:45:54.734173"
     }
   }
 }
