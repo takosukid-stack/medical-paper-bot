@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42223072": {
-      "title": "Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer.",
-      "reported_at": "2026-06-03T15:27:59.418233"
-    },
-    "42224631": {
-      "title": "Autophagy Inhibition Reprograms the Tumor Microenvironment of Pancreatic Cancer to Promote Macrophage Phagocytosis of Tumor Cells.",
-      "reported_at": "2026-06-03T15:27:59.418233"
-    },
-    "42224085": {
-      "title": "DNA Hypomethylation in Pancreatic Cancer Tissues Before Treatment, Defined by KRAS-mutated Circulating Tumor DNA, is Associated With Poor Prognosis.",
-      "reported_at": "2026-06-03T15:27:59.418233"
-    },
-    "41801133": {
-      "title": "Overcoming Adaptive Resistance to KRASG12D Blockade in Pancreatic Cancer through Vertical Pathway Inhibition.",
-      "reported_at": "2026-06-03T15:27:59.418233"
-    },
-    "41650466": {
-      "title": "Convergence for Inactivation of TGFβ Signaling Is a Common Feature of Advanced Pancreatic Cancer.",
-      "reported_at": "2026-06-03T15:27:59.418233"
-    },
     "41687718": {
       "title": "Nivolumab plus chemotherapy as first-line treatment for advanced gastric, gastroesophageal junction, and esophageal adenocarcinoma: 5-year follow-up results from CheckMate 649.",
       "reported_at": "2026-06-04T10:49:28.522150"
@@ -2807,6 +2787,26 @@
     "43098697": {
       "title": "TEAD functions as a conserved master regulator of DNA repair systems: implications for cancer immunotherapy.",
       "reported_at": "2026-11-30T03:05:03.113602"
+    },
+    "42969685": {
+      "title": "Spatial Acid-Associated Niches Inform Irinotecan-Based DEB-TACE in Colorectal Liver Metastases: A Multicentre Randomized Trial.",
+      "reported_at": "2026-12-01T10:20:19.661629"
+    },
+    "42963959": {
+      "title": "Primary Liver Cancer and Other Malignancies in Alcohol Use Disorder and Alcohol-Associated Liver Disease.",
+      "reported_at": "2026-12-01T10:20:19.661629"
+    },
+    "43109984": {
+      "title": "Chronic stress promotes intrahepatic cholangiocarcinoma by depleting Lactobacillus-derived indole-3-lactic acid and impairing CD8<sup>+</sup> T-cell immunity.",
+      "reported_at": "2026-12-01T10:20:19.661629"
+    },
+    "43012338": {
+      "title": "RNF216 Drives Hepatocellular Carcinoma Progression by Ubiquitin-Dependent Degradation of the Tumour Suppressor CYLD.",
+      "reported_at": "2026-12-01T10:20:19.661629"
+    },
+    "43085828": {
+      "title": "Fibroblast-driven stromal barrier is associated with resistance to selective internal radiation therapy plus nivolumab in hepatocellular carcinoma.",
+      "reported_at": "2026-12-01T10:20:19.661629"
     }
   }
 }
