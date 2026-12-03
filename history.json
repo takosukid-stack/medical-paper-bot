@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41990300": {
-      "title": "Lenalidomide Plus Rituximab for Relapsed/Refractory Indolent Non-Hodgkin Lymphoma: 5-Year Follow-Up and Subgroup Analyses From the Phase III AUGMENT Trial.",
-      "reported_at": "2026-06-06T08:08:28.448303"
-    },
-    "42159161": {
-      "title": "Integration of venetoclax into a fludarabine and melphalan conditioning regimen in patients aged 50 years and older with acute myeloid leukemia and myelodysplastic syndrome: Results from a phase 2 clinical trial.",
-      "reported_at": "2026-06-06T08:08:28.448303"
-    },
-    "41758929": {
-      "title": "Isatuximab, bortezomib, lenalidomide, and dexamethasone for multiple myeloma: dynamics of MRD negativity in the IMROZ study.",
-      "reported_at": "2026-06-06T08:08:28.448303"
-    },
-    "42235013": {
-      "title": "All-Oral Treatment of Newly Diagnosed Acute Myeloid Leukemia.",
-      "reported_at": "2026-06-06T08:08:28.448303"
-    },
-    "42225588": {
-      "title": "Antibody-drug conjugates in hematologic malignancies.",
-      "reported_at": "2026-06-06T08:08:28.448303"
-    },
     "42223137": {
       "title": "Pemigatinib for Unresectable or Metastatic Cholangiocarcinoma With Fibroblast Growth Factor Receptor-2 Rearrangement: Results From the Phase 3 FIGHT-302 Trial.",
       "reported_at": "2026-06-07T09:53:52.199332"
@@ -2787,6 +2767,26 @@
     "43121119": {
       "title": "Beyond the Signal: KRAS Reprograms Fate of Cancer mRNAs.",
       "reported_at": "2026-12-02T17:10:01.995025"
+    },
+    "43097258": {
+      "title": "Artificial intelligence-guided selection of adjuvant chemotherapy and survival in gastric cancer.",
+      "reported_at": "2026-12-03T21:16:57.812100"
+    },
+    "43118374": {
+      "title": "ASKB589, a Novel Anti-Claudin 18.2 Antibody, Plus Capecitabine/Oxaliplatin With PD-1 Blockade as First-Line Therapy for Gastric and Gastroesophageal Junction Adenocarcinoma: Two Phase I/II Trials.",
+      "reported_at": "2026-12-03T21:16:57.812100"
+    },
+    "43108330": {
+      "title": "Prognostic impact of peritoneal cytology status at gastrectomy in gastric cancer with positive cytology or limited peritoneal metastasis: a multicenter cohort study.",
+      "reported_at": "2026-12-03T21:16:57.812100"
+    },
+    "42944548": {
+      "title": "CLDN18.2 ADCs \"A Real Step Forward\" for Stomach Cancer.",
+      "reported_at": "2026-12-03T21:16:57.812100"
+    },
+    "43102800": {
+      "title": "Immortal time and prognostic selection can reproduce the reported survival benefit of conversion surgery in retrospective studies of stage IV gastric cancer: a simulation study.",
+      "reported_at": "2026-12-03T21:16:57.812100"
     }
   }
 }
