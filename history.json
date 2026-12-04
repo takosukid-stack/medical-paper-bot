@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42223137": {
-      "title": "Pemigatinib for Unresectable or Metastatic Cholangiocarcinoma With Fibroblast Growth Factor Receptor-2 Rearrangement: Results From the Phase 3 FIGHT-302 Trial.",
-      "reported_at": "2026-06-07T09:53:52.199332"
-    },
-    "41999612": {
-      "title": "Atezolizumab for Alveolar Soft Part Sarcoma: A Clinical Trial Update.",
-      "reported_at": "2026-06-07T09:53:52.199332"
-    },
-    "42243864": {
-      "title": "Solitary infantile myofibromatosis of the extremities: a multicenter case series with descriptive analysis of recurrence and β-catenin expression.",
-      "reported_at": "2026-06-07T09:53:52.199332"
-    },
-    "42240449": {
-      "title": "Detecting ctDNA Using Personalized Structural Variants to Forecast Recurrence in Localized Soft Tissue Sarcoma.",
-      "reported_at": "2026-06-07T09:53:52.199332"
-    },
-    "41817407": {
-      "title": "Safety and Efficacy of Epirubicin, Ifosfamide, and Nivolumab as First-Line Treatment for Patients with Undifferentiated Pleomorphic Sarcoma.",
-      "reported_at": "2026-06-07T09:53:52.199332"
-    },
     "42241671": {
       "title": "Guanylyl Cyclase 2C-Targeted Chimeric Antigen Receptor T-Cell Therapy in Patients With Metastatic Colorectal Cancer.",
       "reported_at": "2026-06-08T13:57:04.981201"
@@ -2787,6 +2767,26 @@
     "43102800": {
       "title": "Immortal time and prognostic selection can reproduce the reported survival benefit of conversion surgery in retrospective studies of stage IV gastric cancer: a simulation study.",
       "reported_at": "2026-12-03T21:16:57.812100"
+    },
+    "43131938": {
+      "title": "Outcomes of immunotherapy-containing treatment after prior immunotherapy in recurrent endometrial cancer.",
+      "reported_at": "2026-12-04T10:55:30.422496"
+    },
+    "43103368": {
+      "title": "National adoption and outcomes of hyperthermic intraperitoneal chemotherapy in advanced gynecologic cancer after OVHIPEC-1.",
+      "reported_at": "2026-12-04T10:55:30.422496"
+    },
+    "42849725": {
+      "title": "Sofetabart mipitecan, an antibody-drug conjugate targeting folate receptor alpha, in high-grade ovarian cancer: results from the first-in-human phase I study.",
+      "reported_at": "2026-12-04T10:55:30.422496"
+    },
+    "43131937": {
+      "title": "Ethical considerations for mainstreaming germline testing for patients with ovarian cancer.",
+      "reported_at": "2026-12-04T10:55:30.422496"
+    },
+    "42392870": {
+      "title": "Germline CDK12 Variants in Aggressive Prostate Cancer.",
+      "reported_at": "2026-12-04T10:55:30.422496"
     }
   }
 }
