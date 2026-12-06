@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42241671": {
-      "title": "Guanylyl Cyclase 2C-Targeted Chimeric Antigen Receptor T-Cell Therapy in Patients With Metastatic Colorectal Cancer.",
-      "reported_at": "2026-06-08T13:57:04.981201"
-    },
-    "42241009": {
-      "title": "Treatment Delays in Early Age-Onset Colorectal Cancer.",
-      "reported_at": "2026-06-08T13:57:04.981201"
-    },
-    "42237020": {
-      "title": "Abundance and balance of circulating leukocyte subsets and colorectal cancer survival.",
-      "reported_at": "2026-06-08T13:57:04.981201"
-    },
-    "42241233": {
-      "title": "Hepatic Arterial Infusion Chemotherapy for Metastatic Colorectal Cancer: Real-World Outcomes of Intensification and Salvage Strategies.",
-      "reported_at": "2026-06-08T13:57:04.981201"
-    },
-    "42231123": {
-      "title": "Prognostic Significance of KRAS G12C Versus Non-G12C RAS Mutations in Metastatic Colorectal Cancer: A Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-08T13:57:04.981201"
-    },
     "42030777": {
       "title": "Determinants of long-term survival from atezolizumab plus bevacizumab in unresectable hepatocellular carcinoma.",
       "reported_at": "2026-06-09T10:46:38.106923"
@@ -2807,6 +2787,18 @@
     "42675139": {
       "title": "Tisagenlecleucel for post-transplant relapse in young acute lymphoblastic leukemia patients: European real-world determinants of outcome.",
       "reported_at": "2026-12-05T03:16:06.587860"
+    },
+    "43131762": {
+      "title": "Extracellular vimentin vaccination demonstrates safety and survival benefit in the translational setting of canine osteosarcoma.",
+      "reported_at": "2026-12-06T02:54:39.753712"
+    },
+    "43137469": {
+      "title": "Risk factors for adolescent and young adult cancer: a scoping review of global evidence, 2014-2024.",
+      "reported_at": "2026-12-06T02:54:39.753712"
+    },
+    "43106227": {
+      "title": "Modern management in oncology: The synthetic control arm study design.",
+      "reported_at": "2026-12-06T02:54:39.753712"
     }
   }
 }
