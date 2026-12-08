@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42268676": {
-      "title": "A phase II clinical trial of albumin-bound paclitaxel, cisplatin, gemcitabine (NABPLAGEM) and paricalcitol as neoadjuvant therapy in pancreatic cancer.",
-      "reported_at": "2026-06-10T23:20:45.274714"
-    },
-    "42253266": {
-      "title": "Prevalence and Clinical Significance of Abnormal Findings on Pre-Diagnostic Imaging in Pancreatic Ductal Adenocarcinoma.",
-      "reported_at": "2026-06-10T23:20:45.274714"
-    },
-    "42240448": {
-      "title": "Convergence of KRAS Mutations and MTAP Loss in Pancreatic Cancer: Genomic Landscape and Clinical Implications.",
-      "reported_at": "2026-06-10T23:20:45.274714"
-    },
-    "42249558": {
-      "title": "Niraparib in pancreatic cancer with germline or somatic DNA damage repair (DDR) gene alterations (BRCA and beyond): A phase II study (NIRA-PANC).",
-      "reported_at": "2026-06-10T23:20:45.274714"
-    },
-    "42240122": {
-      "title": "Trends in Pancreatic Cancer Incidence, Prevalence, and Mortality in the United States and High SDI Countries (1991-2021) and Future Projections: A Forecasting Population-Based Analysis.",
-      "reported_at": "2026-06-10T23:20:45.274714"
-    },
     "42268543": {
       "title": "Preoperative chemotherapy with docetaxel, oxaliplatin, and S-1 for gastric cancer with extensive lymph node metastasis: 3-year follow-up results from JCOG1704.",
       "reported_at": "2026-06-11T23:17:51.947692"
@@ -2791,6 +2771,10 @@
     "42227585": {
       "title": "A Whole Genomic CRISPR/Cas9 Screen Identifies the Amino Acid Transporter SLC43A1 (LAT3) as a Major Determinant of Oxaliplatin Sensitivity in Colorectal Cancer Cells.",
       "reported_at": "2026-12-07T02:58:01.627824"
+    },
+    "42462822": {
+      "title": "A machine learning approach to non-invasive prediction of hepatic decompensation in compensated advanced chronic liver disease: The CIRI model.",
+      "reported_at": "2026-12-08T07:21:42.450296"
     }
   }
 }
