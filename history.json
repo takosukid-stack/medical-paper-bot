@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42268543": {
-      "title": "Preoperative chemotherapy with docetaxel, oxaliplatin, and S-1 for gastric cancer with extensive lymph node metastasis: 3-year follow-up results from JCOG1704.",
-      "reported_at": "2026-06-11T23:17:51.947692"
-    },
-    "42240715": {
-      "title": "Comparison of oncological outcomes between robotic and laparoscopic surgeries for gastric cancer: a multi-institutional cohort study in Japan.",
-      "reported_at": "2026-06-11T23:17:51.947692"
-    },
-    "42250164": {
-      "title": "Clinical outcomes of endoscopic resection for remnant gastric cancer: a multicenter prospective cohort study.",
-      "reported_at": "2026-06-11T23:17:51.947692"
-    },
-    "42259601": {
-      "title": "Targeting ATF4 overcomes dual resistance to chemo-immunotherapy in gastric cancer by disrupting the DNA damage response.",
-      "reported_at": "2026-06-11T23:17:51.947692"
-    },
     "42263503": {
       "title": "Pelvic exenteration for cervical cancer - Oncologic outcome and long-term health-related quality of life, a mixed methods study.",
       "reported_at": "2026-06-12T23:11:43.099635"
@@ -2775,6 +2759,22 @@
     "42462822": {
       "title": "A machine learning approach to non-invasive prediction of hepatic decompensation in compensated advanced chronic liver disease: The CIRI model.",
       "reported_at": "2026-12-08T07:21:42.450296"
+    },
+    "42913256": {
+      "title": "A new era in anti-RAS therapy: Unique challenges and opportunities for radiotherapy clinical trials.",
+      "reported_at": "2026-12-09T06:18:17.959701"
+    },
+    "43152757": {
+      "title": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems.",
+      "reported_at": "2026-12-09T06:18:17.959701"
+    },
+    "43152637": {
+      "title": "Phase II study of Minnelide in patients with advanced previously treated adenosquamous carcinoma of the pancreas.",
+      "reported_at": "2026-12-09T06:18:17.959701"
+    },
+    "43132861": {
+      "title": "Depth of response and early tumor shrinkage correlate with overall survival in unresectable pancreatic cancer: the multicenter observational NAPOLEON-1/2 study.",
+      "reported_at": "2026-12-09T06:18:17.959701"
     }
   }
 }
