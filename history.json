@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41770817": {
-      "title": "Fixed-duration VenO vs FCR/BR in fit patients with untreated CLL: primary analysis of the phase 3 CRISTALLO trial.",
-      "reported_at": "2026-06-13T22:59:12.255919"
-    },
-    "42275247": {
-      "title": "A novel triple-knockout allogeneic BCMA CAR T cell therapy (CT0590) in multiple myeloma: preclinical and phase I study.",
-      "reported_at": "2026-06-13T22:59:12.255919"
-    },
-    "42285608": {
-      "title": "Blinatumomab bypasses CD28 blockade to sustain T-cell cytotoxicity and improve survival in a xenograft B-ALL model.",
-      "reported_at": "2026-06-13T22:59:12.255919"
-    },
-    "41758961": {
-      "title": "Study of NSD2 using a dTAG system reveals its molecular mechanism and oncogenic implications in t(4;14) multiple myeloma.",
-      "reported_at": "2026-06-13T22:59:12.255919"
-    },
-    "42284198": {
-      "title": "Anbalcabtagene autoleucel (PD-1 and TIGIT knockdown CD19 CAR-T) for relapsed/refractory large B-cell lymphoma (CRC01-01).",
-      "reported_at": "2026-06-13T22:59:12.255919"
-    },
     "42260101": {
       "title": "Post-adjuvant chemotherapy in ctDNA-positive patients with resected colorectal cancer: a randomized phase 3 trial.",
       "reported_at": "2026-06-15T23:31:26.205116"
@@ -2763,6 +2743,26 @@
     "42950611": {
       "title": "DNA methylation-based immune profiling reveals distinct subtypes in esophageal adenocarcinoma.",
       "reported_at": "2026-12-10T10:06:16.124793"
+    },
+    "43148333": {
+      "title": "The PI3K pathway: Zeroing in on the target.",
+      "reported_at": "2026-12-11T11:17:32.125015"
+    },
+    "43148334": {
+      "title": "Patient-reported outcome measurement in endometrial cancer clinical trials: An exploratory, cross-sectional characterization of the ClinicalTrials.gov registry.",
+      "reported_at": "2026-12-11T11:17:32.125015"
+    },
+    "43147717": {
+      "title": "Identifying novel factors associated with therapy-related myeloid neoplasms and PARP inhibitor treatment.",
+      "reported_at": "2026-12-11T11:17:32.125015"
+    },
+    "43152647": {
+      "title": "A phase II trial of duloxetine for antibody-drug conjugate-induced peripheral neuropathy in patients with urothelial cancer.",
+      "reported_at": "2026-12-11T11:17:32.125015"
+    },
+    "43137458": {
+      "title": "Carnitine-Linked Metabolism in Cancer: A Context-Dependent Tumor-Host Therapeutic Axis.",
+      "reported_at": "2026-12-11T11:17:32.125015"
     }
   }
 }
