@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42260101": {
-      "title": "Post-adjuvant chemotherapy in ctDNA-positive patients with resected colorectal cancer: a randomized phase 3 trial.",
-      "reported_at": "2026-06-15T23:31:26.205116"
-    },
-    "42013403": {
-      "title": "Amivantamab Monotherapy in Chemorefractory <i>RAS</i>/<i>BRAF</i> Wild-Type Metastatic Colorectal Cancer: Results From OrigAMI-1, an Open-Label, Phase Ib/II Study.",
-      "reported_at": "2026-06-15T23:31:26.205116"
-    },
-    "42265335": {
-      "title": "Body mass index, adjuvant chemotherapy, toxicity, and survival in non-metastatic colorectal cancer: an individual participant data meta-analysis (OCTOPUS).",
-      "reported_at": "2026-06-15T23:31:26.205116"
-    },
-    "42244408": {
-      "title": "Site- and age-dependent associations between Fusobacterium nucleatum and colorectal cancer mortality.",
-      "reported_at": "2026-06-15T23:31:26.205116"
-    },
-    "42286232": {
-      "title": "Fecal immunochemical tests from population-based colorectal cancer screening programs support prospective microbiome cohorts.",
-      "reported_at": "2026-06-15T23:31:26.205116"
-    },
     "42286810": {
       "title": "Clinical and Molecular Response to Vorasidenib in Post-Transplant Patient with IDH2-mutant Intrahepatic Cholangiocarcinoma.",
       "reported_at": "2026-06-16T23:20:30.831270"
@@ -2783,6 +2763,26 @@
     "43170798": {
       "title": "Classification Advancement Meeting recommendations towards a unified classification of myeloid neoplasms and acute leukemias.",
       "reported_at": "2026-12-12T11:39:35.429889"
+    },
+    "42933087": {
+      "title": "A health-related quality of life measurement strategy for solid rare cancers: Primary findings from the EORTC Quality of Life Group (QLG) QoL Rare Cancer Study.",
+      "reported_at": "2026-12-13T09:24:05.964424"
+    },
+    "43146834": {
+      "title": "Hedgehog-targeted therapy in sclerosing epithelioid fibrosarcoma: a new hope in a resistant disease?",
+      "reported_at": "2026-12-13T09:24:05.964424"
+    },
+    "43155146": {
+      "title": "Camrelizumab in combination with apatinib for advanced adrenal cortical carcinoma: a single-arm, phase 2 trial.",
+      "reported_at": "2026-12-13T09:24:05.964424"
+    },
+    "43153594": {
+      "title": "Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups.",
+      "reported_at": "2026-12-13T09:24:05.964424"
+    },
+    "42994245": {
+      "title": "Osteosarcoma as a second or later malignancy: Presentation, treatment, and survival of 198 patients from the Cooperative Osteosarcoma Study Group.",
+      "reported_at": "2026-12-13T09:24:05.964424"
     }
   }
 }
