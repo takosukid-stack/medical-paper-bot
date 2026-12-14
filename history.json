@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42286810": {
-      "title": "Clinical and Molecular Response to Vorasidenib in Post-Transplant Patient with IDH2-mutant Intrahepatic Cholangiocarcinoma.",
-      "reported_at": "2026-06-16T23:20:30.831270"
-    },
-    "42297215": {
-      "title": "A myeloid immunosuppressive phenotype defines primary refractoriness to atezolizumab Plus bevacizumab in hepatocellular caarcinoma.",
-      "reported_at": "2026-06-16T23:20:30.831270"
-    },
-    "41861279": {
-      "title": "Lactylation Converts ABHD6 into a Mitochondrial Regulator That Drives Lenvatinib Resistance in Hepatocellular Carcinoma.",
-      "reported_at": "2026-06-16T23:20:30.831270"
-    },
-    "42269836": {
-      "title": "In vivo base editing alleviates hepatic iron accumulation and fibrosis in models of HFE-related hereditary hemochromatosis.",
-      "reported_at": "2026-06-16T23:20:30.831270"
-    },
-    "41923640": {
-      "title": "Sulfur partitioning from cysteine controls T cell proliferation and effector function.",
-      "reported_at": "2026-06-16T23:20:30.831270"
-    },
     "41870276": {
       "title": "Pancreatic Cancer Detection Consortium Biomarker Bakeoff: A Phase II Blinded Biomarker Validation and Panel Discovery Study.",
       "reported_at": "2026-06-17T23:20:05.620727"
@@ -2783,6 +2763,26 @@
     "42994245": {
       "title": "Osteosarcoma as a second or later malignancy: Presentation, treatment, and survival of 198 patients from the Cooperative Osteosarcoma Study Group.",
       "reported_at": "2026-12-13T09:24:05.964424"
+    },
+    "43165189": {
+      "title": "A Phase I/II Study of Botensilimab, Balstilimab and Regorafenib (BBR) in Chemotherapy-Resistant Microsatellite Stable Metastatic Colorectal Cancer.",
+      "reported_at": "2026-12-14T09:47:42.431793"
+    },
+    "43165190": {
+      "title": "Zanidatamab Plus Chemotherapy With and Without Bevacizumab as First-line Treatment for Patients With HER2-Positive Advanced or Metastatic Colorectal Cancer.",
+      "reported_at": "2026-12-14T09:47:42.431793"
+    },
+    "43147719": {
+      "title": "Leveraging artificial intelligence to predict immune-checkpoint inhibitors efficacy in proficient mismatch repair metastatic colorectal cancer.",
+      "reported_at": "2026-12-14T09:47:42.431793"
+    },
+    "42962410": {
+      "title": "Circulating tumor DNA-guided therapeutic strategies for metastatic colorectal cancer patients with multiple small pulmonary-limited nodules: A prospective cohort study.",
+      "reported_at": "2026-12-14T09:47:42.431793"
+    },
+    "43146807": {
+      "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
+      "reported_at": "2026-12-14T09:47:42.431793"
     }
   }
 }
