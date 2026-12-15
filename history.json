@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41870276": {
-      "title": "Pancreatic Cancer Detection Consortium Biomarker Bakeoff: A Phase II Blinded Biomarker Validation and Panel Discovery Study.",
-      "reported_at": "2026-06-17T23:20:05.620727"
-    },
-    "41817415": {
-      "title": "Mitochondrial-Localized Keratin 17 Promotes Chemoresistance in Basal-like Pancreatic Cancer.",
-      "reported_at": "2026-06-17T23:20:05.620727"
-    },
-    "41941748": {
-      "title": "DPY30 Is an Epigenetic Decoupler Linking Replication Stress to Immunoediting in Pancreatic Cancer.",
-      "reported_at": "2026-06-17T23:20:05.620727"
-    },
-    "41837750": {
-      "title": "A Malignant Subpopulation of H2AFZ+ Cells Interacts with Myeloid Cells to Promote an Anti-inflammatory Microenvironment and Drive Hepatic Metastasis, Revealing an Immunotherapeutic Strategy for Pancreatic Ductal Adenocarcinoma.",
-      "reported_at": "2026-06-17T23:20:05.620727"
-    },
-    "42290170": {
-      "title": "DPY30 Sticks a Fork in PDAC Immunity.",
-      "reported_at": "2026-06-17T23:20:05.620727"
-    },
     "41910595": {
       "title": "Telisotuzumab Adizutecan (ABBV-400), a Novel c-Met-Targeting Antibody-Drug Conjugate: First-in-Human Results in Advanced Gastric/Gastroesophageal Junction Cancer.",
       "reported_at": "2026-06-18T23:31:17.487029"
@@ -2783,6 +2763,26 @@
     "43146807": {
       "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
       "reported_at": "2026-12-14T09:47:42.431793"
+    },
+    "43171527": {
+      "title": "EP3⁺FAP⁺ Fibroblasts Orchestrate Polyamine-Catabolic Immunosuppression and Cancer Stemness to Enable Early Hepatocellular Carcinoma Relapse.",
+      "reported_at": "2026-12-15T15:58:12.461674"
+    },
+    "43014141": {
+      "title": "Liver cancer incidence trends in younger versus older adults over time: an analysis of population-based cancer registry data.",
+      "reported_at": "2026-12-15T15:58:12.461674"
+    },
+    "42826094": {
+      "title": "Placenta-Related PEG10 Inhibits mRNA Decay to Promote Glucose Metabolism and Tumor Progression in Hepatocellular Carcinoma.",
+      "reported_at": "2026-12-15T15:58:12.461674"
+    },
+    "43182932": {
+      "title": "Circulating kidney injury molecule-1 levels are associated with outcomes in clear cell and papillary renal cell carcinoma: A multicohort international study.",
+      "reported_at": "2026-12-15T15:58:12.461674"
+    },
+    "43180413": {
+      "title": "mTOR inhibition enhances the efficacy of FGFR inhibitor in FGFR2 fusion-positive intrahepatic cholangiocarcinoma.",
+      "reported_at": "2026-12-15T15:58:12.461674"
     }
   }
 }
