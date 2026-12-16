@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41910595": {
-      "title": "Telisotuzumab Adizutecan (ABBV-400), a Novel c-Met-Targeting Antibody-Drug Conjugate: First-in-Human Results in Advanced Gastric/Gastroesophageal Junction Cancer.",
-      "reported_at": "2026-06-18T23:31:17.487029"
-    },
-    "42310181": {
-      "title": "Catheter based intraperitoneal chemotherapy using taxane for peritoneal metastases from gastric cancer: from bench to bedside-a narrative review.",
-      "reported_at": "2026-06-18T23:31:17.487029"
-    },
-    "42310180": {
-      "title": "CXCL12 upregulates PD-L1 expression and promotes M2 polarisation of tumour-associated macrophages to confer anti-PD-1 resistance in gastric cancer.",
-      "reported_at": "2026-06-18T23:31:17.487029"
-    },
-    "42287473": {
-      "title": "Oral vitamin B₁₂ after total gastrectomy for gastric cancer: mapping the evidence.",
-      "reported_at": "2026-06-18T23:31:17.487029"
-    },
-    "41838958": {
-      "title": "A Noncanonical RNA-Binding Function of NQO1 Drives Angiogenesis in Esophageal Squamous Cell Carcinoma via Extracellular Vesicle-Mediated AGRN Transfer.",
-      "reported_at": "2026-06-18T23:31:17.487029"
-    },
     "42284713": {
       "title": "Atezolizumab in combination with neoadjuvant chemotherapy and interval cytoreductive surgery for patients with newly diagnosed advanced-stage epithelial ovarian cancer: the AdORN study.",
       "reported_at": "2026-06-19T22:49:21.944461"
@@ -2783,6 +2763,26 @@
     "43180413": {
       "title": "mTOR inhibition enhances the efficacy of FGFR inhibitor in FGFR2 fusion-positive intrahepatic cholangiocarcinoma.",
       "reported_at": "2026-12-15T15:58:12.461674"
+    },
+    "43188849": {
+      "title": "A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer.",
+      "reported_at": "2026-12-16T09:41:05.804602"
+    },
+    "43193122": {
+      "title": "Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer.",
+      "reported_at": "2026-12-16T09:41:05.804602"
+    },
+    "43172738": {
+      "title": "High-throughput immune selection uncovers an aggrephagy-associated proliferative state in KRAS-mutant PDAC that survives TCR-T cell pressure.",
+      "reported_at": "2026-12-16T09:41:05.804602"
+    },
+    "42825474": {
+      "title": "Targeting Distinct Cell-Cycle Nodes Overcomes RAS Inhibitor Resistance.",
+      "reported_at": "2026-12-16T09:41:05.804602"
+    },
+    "43165171": {
+      "title": "Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk.",
+      "reported_at": "2026-12-16T09:41:05.804602"
     }
   }
 }
