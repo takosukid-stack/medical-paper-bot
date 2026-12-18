@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41911073": {
-      "title": "Venetoclax combinations in untreated CLL: 5-year results and patient-reported outcomes analysis of the CLL13/GAIA trial.",
-      "reported_at": "2026-06-20T23:02:04.199054"
-    },
-    "41915772": {
-      "title": "Lenalidomide plus rituximab for previously untreated advanced follicular lymphoma: the 10-year RELEVANCE trial analysis.",
-      "reported_at": "2026-06-20T23:02:04.199054"
-    },
-    "42217458": {
-      "title": "Tafasitamab plus lenalidomide and R-CHOP versus R-CHOP for first-line treatment of patients with high-risk diffuse large B-cell lymphoma (frontMIND): a global, phase 3, randomised, double-blind, placebo-controlled trial.",
-      "reported_at": "2026-06-20T23:02:04.199054"
-    },
-    "41824381": {
-      "title": "Radiotherapy for indolent primary cutaneous B-cell lymphoma: an international multicenter ILROG analysis.",
-      "reported_at": "2026-06-20T23:02:04.199054"
-    },
-    "42030539": {
-      "title": "Expert Opinion on the Diagnosis and Treatment of Hematologic Malignancies During Pregnancy.",
-      "reported_at": "2026-06-20T23:02:04.199054"
-    },
     "42310813": {
       "title": "Survival and prognosis of neurofibromatosis type 1-associated malignant peripheral nerve sheath tumours: a systematic review and meta-analysis.",
       "reported_at": "2026-06-21T23:05:04.581875"
@@ -2771,6 +2751,26 @@
     "43179355": {
       "title": "A spatial cellular niche-centered clinical-histopathological model for predicting pathological response to neoadjuvant therapy in gastric cancer.",
       "reported_at": "2026-12-17T01:59:50.485345"
+    },
+    "43179241": {
+      "title": "A randomized controlled eHealth clinical trial to improve quality of life and decrease stress in ovarian cancer survivors.",
+      "reported_at": "2026-12-18T01:08:14.815327"
+    },
+    "43198328": {
+      "title": "Oncologic and reproductive outcomes after trachelectomy across ConCerv and GOG-0278 clinicopathologic profiles: a multicenter study from the KAMOGAWA Group.",
+      "reported_at": "2026-12-18T01:08:14.815327"
+    },
+    "43171163": {
+      "title": "New GLS1 Inhibitor Revives Interest in Glutaminase as a Target.",
+      "reported_at": "2026-12-18T01:08:14.815327"
+    },
+    "43162283": {
+      "title": "A phase II evaluation of sacituzumab govitecan (IMMU-132), an anti-trop-2-SN-38 antibody-drug conjugate, in platinum-resistant ovarian cancer (NCT06028932).",
+      "reported_at": "2026-12-18T01:08:14.815327"
+    },
+    "43204449": {
+      "title": "Inflammation-related exposures and histotype- specific ovarian cancer risk in the ovarian cancer association consortium (OCAC).",
+      "reported_at": "2026-12-18T01:08:14.815327"
     }
   }
 }
