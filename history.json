@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42310813": {
-      "title": "Survival and prognosis of neurofibromatosis type 1-associated malignant peripheral nerve sheath tumours: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-21T23:05:04.581875"
-    },
-    "42106259": {
-      "title": "The case for tumour-agnostic reimbursement of dual immunotherapy.",
-      "reported_at": "2026-06-21T23:05:04.581875"
-    },
-    "42296390": {
-      "title": "Robust response to pembrolizumab in Temozolomide-Associated Hypermutated and Microsatellite Instability-High Functional Pancreatic Neuroendocrine Tumor.",
-      "reported_at": "2026-06-21T23:05:04.581875"
-    },
     "42295205": {
       "title": "Involvement of tyrosine phosphatase PTPROt in acquired resistance to FGFR inhibitor therapy in colorectal cancer.",
       "reported_at": "2026-06-22T23:16:07.718649"
@@ -2771,6 +2759,26 @@
     "43204449": {
       "title": "Inflammation-related exposures and histotype- specific ovarian cancer risk in the ovarian cancer association consortium (OCAC).",
       "reported_at": "2026-12-18T01:08:14.815327"
+    },
+    "43182928": {
+      "title": "The mechanisms, clinical manifestations, and management of bispecific antibody toxicities.",
+      "reported_at": "2026-12-19T00:59:08.546026"
+    },
+    "42832396": {
+      "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia: the ECOG-ACRIN E1910 study.",
+      "reported_at": "2026-12-19T00:59:08.546026"
+    },
+    "43192597": {
+      "title": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+      "reported_at": "2026-12-19T00:59:08.546026"
+    },
+    "43179928": {
+      "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
+      "reported_at": "2026-12-19T00:59:08.546026"
+    },
+    "42848320": {
+      "title": "Efficacy and Safety of Alectinib in Pediatric and Adult Patients with ALK-Altered Advanced Solid Tumors: A Phase II TACKLE Trial (NCCH1712/MK003).",
+      "reported_at": "2026-12-19T00:59:08.546026"
     }
   }
 }
