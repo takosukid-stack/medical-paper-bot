@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42295205": {
-      "title": "Involvement of tyrosine phosphatase PTPROt in acquired resistance to FGFR inhibitor therapy in colorectal cancer.",
-      "reported_at": "2026-06-22T23:16:07.718649"
-    },
-    "42290595": {
-      "title": "Patient-Level Socioecological Comorbidities and Time to Initiation of Curative-Intent Treatment for Colorectal Cancer.",
-      "reported_at": "2026-06-22T23:16:07.718649"
-    },
-    "42290606": {
-      "title": "Cost-Effectiveness of Pelvic Floor Reconstruction Using Biological Mesh After Extralevator Abdominoperineal resection for Rectal Cancer.",
-      "reported_at": "2026-06-22T23:16:07.718649"
-    },
-    "42142432": {
-      "title": "Performance of FIT-based colorectal cancer screening in Denmark from 2014 to 2022.",
-      "reported_at": "2026-06-22T23:16:07.718649"
-    },
-    "42308525": {
-      "title": "ypTNM versus pTNM staging after neoadjuvant therapy in rectal cancer.",
-      "reported_at": "2026-06-22T23:16:07.718649"
-    },
     "42323021": {
       "title": "MRI-based prediction of very early recurrence within 1 year after resection of HCC: An international cohort study.",
       "reported_at": "2026-06-23T23:04:40.400500"
@@ -2779,6 +2759,10 @@
     "42848320": {
       "title": "Efficacy and Safety of Alectinib in Pediatric and Adult Patients with ALK-Altered Advanced Solid Tumors: A Phase II TACKLE Trial (NCCH1712/MK003).",
       "reported_at": "2026-12-19T00:59:08.546026"
+    },
+    "43182965": {
+      "title": "Phase 2 study of trabectedin versus doxorubicin plus dacarbazine in advanced solitary fibrous tumor.",
+      "reported_at": "2026-12-20T00:19:42.135720"
     }
   }
 }
