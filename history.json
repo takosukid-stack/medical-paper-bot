@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42323021": {
-      "title": "MRI-based prediction of very early recurrence within 1 year after resection of HCC: An international cohort study.",
-      "reported_at": "2026-06-23T23:04:40.400500"
-    },
-    "42331230": {
-      "title": "Hepatic artery infusion pump chemotherapy for unresectable intrahepatic cholangiocarcinoma: Pooled individual patient-level analysis of four clinical trials.",
-      "reported_at": "2026-06-23T23:04:40.400500"
-    },
-    "42329862": {
-      "title": "EGFR N-Glycosylation Catalyzed by NDST2 Promotes Lenvatinib Resistance in Hepatocellular Carcinoma.",
-      "reported_at": "2026-06-23T23:04:40.400500"
-    },
-    "42330567": {
-      "title": "Outcomes of patients treated by FGFR inhibitors according to alteration types: An agnostic monocentric retrospective cohort.",
-      "reported_at": "2026-06-23T23:04:40.400500"
-    },
-    "42314062": {
-      "title": "HSPA6 Confers Lenvatinib Resistance in Hepatocellular Carcinoma by Promoting Phase Separation-Mediated TXNRD1 Stabilization to Suppress Ferroptosis.",
-      "reported_at": "2026-06-23T23:04:40.400500"
-    },
     "42102674": {
       "title": "Integrating tumor volumetry and liquid biopsy: a New model to define prognosis in advanced pancreatic ductal adenocarcinoma.",
       "reported_at": "2026-06-24T23:01:56.102899"
@@ -2763,6 +2743,22 @@
     "43182965": {
       "title": "Phase 2 study of trabectedin versus doxorubicin plus dacarbazine in advanced solitary fibrous tumor.",
       "reported_at": "2026-12-20T00:19:42.135720"
+    },
+    "43204472": {
+      "title": "Tumor-Informed ctDNA in Gastrointestinal Cancers Review: Promise and Pitfalls.",
+      "reported_at": "2026-12-21T00:52:02.806414"
+    },
+    "43193123": {
+      "title": "Phase 1b study of personalized peptide vaccine with or without pembrolizumab in patients with microsatellite stable metastatic colorectal cancer.",
+      "reported_at": "2026-12-21T00:52:02.806414"
+    },
+    "43202366": {
+      "title": "Methylation-Controlled Ubiquitination of YAP by TTC3 Suppresses Tumor Stemness in Colorectal Cancer.",
+      "reported_at": "2026-12-21T00:52:02.806414"
+    },
+    "43203486": {
+      "title": "Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.",
+      "reported_at": "2026-12-21T00:52:02.806414"
     }
   }
 }
