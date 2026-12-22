@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42102674": {
-      "title": "Integrating tumor volumetry and liquid biopsy: a New model to define prognosis in advanced pancreatic ductal adenocarcinoma.",
-      "reported_at": "2026-06-24T23:01:56.102899"
-    },
-    "42335570": {
-      "title": "Non-thermal focused ultrasound with FOLFIRINOX for borderline resectable or locally advanced pancreatic cancer: An explorative phase II trial.",
-      "reported_at": "2026-06-24T23:01:56.102899"
-    },
-    "42314164": {
-      "title": "Aerobic Exercise Activates S1PR1 Signaling in Tumor Endothelial Cells to Promote Vascular Function in Pancreatic Cancer.",
-      "reported_at": "2026-06-24T23:01:56.102899"
-    },
-    "42068760": {
-      "title": "Development and internal validation of a clinical risk prediction model for pancreatic ductal adenocarcinoma in the UK Biobank.",
-      "reported_at": "2026-06-24T23:01:56.102899"
-    },
     "42340615": {
       "title": "Clinicopathological characteristics of gastric papillary adenocarcinoma compared with tubular adenocarcinoma.",
       "reported_at": "2026-06-25T23:12:09.953969"
@@ -2759,6 +2743,22 @@
     "43203486": {
       "title": "Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.",
       "reported_at": "2026-12-21T00:52:02.806414"
+    },
+    "43204798": {
+      "title": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial.",
+      "reported_at": "2026-12-22T02:58:36.166494"
+    },
+    "43206075": {
+      "title": "NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression to drive resistance to PD-1 blockade in hepatocellular carcinoma.",
+      "reported_at": "2026-12-22T02:58:36.166494"
+    },
+    "43199793": {
+      "title": "Treatment Sequencing in Advanced Biliary Tract Cancer: A Real-World Analysis of Second- and Third-Line Therapy and Genomic Landscape.",
+      "reported_at": "2026-12-22T02:58:36.166494"
+    },
+    "43203088": {
+      "title": "Neutrophil-Derived Itaconate Drives Lenvatinib Resistance in Hepatocellular Carcinoma by Alkylating PKM2 to Enhance HIF Transcriptional Activity.",
+      "reported_at": "2026-12-22T02:58:36.166494"
     }
   }
 }
