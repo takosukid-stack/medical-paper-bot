@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42335568": {
-      "title": "Hold the line: Local control strategies in oligoprogressive gynecologic cancers during systemic therapy.",
-      "reported_at": "2026-06-26T23:02:01.040966"
-    },
-    "42090637": {
-      "title": "Malignant Adult Ovarian Germ Cell Tumors: An International Multicenter Study to Identify Relevant Prognostic Risk Factors for Stage IC and Beyond.",
-      "reported_at": "2026-06-26T23:02:01.040966"
-    },
-    "42349039": {
-      "title": "FIGO 2023 staging may result in overtreatment of early-stage endometrial cancer.",
-      "reported_at": "2026-06-26T23:02:01.040966"
-    },
-    "42349204": {
-      "title": "Technical evaluation of commercially available homologous recombination deficiency assays using MyChoice CDx as reference in ovarian cancer.",
-      "reported_at": "2026-06-26T23:02:01.040966"
-    },
-    "42348196": {
-      "title": "Long-Term Outcomes in Patients With Recurrent Ovarian Cancer and Exceptional Response to PARP Inhibitors.",
-      "reported_at": "2026-06-26T23:02:01.040966"
-    },
     "41849227": {
       "title": "A randomized trial of GVHD prophylaxis in haploidentical PBSC transplantation: ATG, PTCy, and low-dose combination therapy.",
       "reported_at": "2026-06-27T22:59:05.708911"
@@ -2759,6 +2739,10 @@
     "43226261": {
       "title": "Mono-ADP-Ribosylation Drives Immunosuppression and Cross-Resistance to Therapy Through Cancer Cell Intrinsic and Extrinsic Mechanisms.",
       "reported_at": "2026-12-23T01:54:49.290671"
+    },
+    "43204501": {
+      "title": "A single-arm, phase II pilot study of paclitaxel polymeric micelles combined with fruquintinib as second-line therapy for advanced gastric cancer.",
+      "reported_at": "2026-12-24T02:07:35.750599"
     }
   }
 }
