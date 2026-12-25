@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41849227": {
-      "title": "A randomized trial of GVHD prophylaxis in haploidentical PBSC transplantation: ATG, PTCy, and low-dose combination therapy.",
-      "reported_at": "2026-06-27T22:59:05.708911"
-    },
-    "42341302": {
-      "title": "Ten-Year Outcomes after CAR T-Cell Therapy for B-Cell Lymphomas.",
-      "reported_at": "2026-06-27T22:59:05.708911"
-    },
-    "42247308": {
-      "title": "IRF2 is an essential transcription factor with pathogenic and prognostic impact in multiple myeloma.",
-      "reported_at": "2026-06-27T22:59:05.708911"
-    },
-    "42350642": {
-      "title": "Teclistamab-based induction treatment in transplant-eligible, newly diagnosed multiple myeloma: a phase 2 trial.",
-      "reported_at": "2026-06-27T22:59:05.708911"
-    },
-    "42350605": {
-      "title": "Immunological mechanisms and therapeutic advances in chronic myeloid leukemia.",
-      "reported_at": "2026-06-27T22:59:05.708911"
-    },
     "42363275": {
       "title": "Proteomics-based approach reveals the involvement of spliceosomal components SF3B and SerpinB9 in dermatofibrosarcoma protuberans.",
       "reported_at": "2026-06-28T22:57:37.502015"
@@ -2743,6 +2723,18 @@
     "43204501": {
       "title": "A single-arm, phase II pilot study of paclitaxel polymeric micelles combined with fruquintinib as second-line therapy for advanced gastric cancer.",
       "reported_at": "2026-12-24T02:07:35.750599"
+    },
+    "43227794": {
+      "title": "Pembrolizumab plus lenvatinib in patients with mismatch repair-proficient advanced endometrial cancer previously treated with chemoimmunotherapy: A single-center retrospective cohort study.",
+      "reported_at": "2026-12-25T02:01:41.296103"
+    },
+    "43228451": {
+      "title": "Phase-I trial of neoadjuvant DURValumab ImmunoTherapy (DURVIT) delivered peritumorally in early-stage cervical cancer: safety and immune efficacy data.",
+      "reported_at": "2026-12-25T02:01:41.296103"
+    },
+    "43216334": {
+      "title": "Prevalence, characteristics, and temporal trends of endometrial cancer survivors in the United States.",
+      "reported_at": "2026-12-25T02:01:41.296103"
     }
   }
 }
