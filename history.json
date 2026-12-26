@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42363275": {
-      "title": "Proteomics-based approach reveals the involvement of spliceosomal components SF3B and SerpinB9 in dermatofibrosarcoma protuberans.",
-      "reported_at": "2026-06-28T22:57:37.502015"
-    },
-    "42361322": {
-      "title": "BRD9 Degraders Unleash GBAF Chromatin Remodeling Activity in Synovial Sarcoma.",
-      "reported_at": "2026-06-28T22:57:37.502015"
-    },
     "42371780": {
       "title": "Dose-Expansion Study of OBI-999, a Globo H-Targeting Antibody-Drug Conjugate, in Patients with Advanced Solid Tumors.",
       "reported_at": "2026-06-29T22:51:30.615901"
@@ -2735,6 +2727,26 @@
     "43216334": {
       "title": "Prevalence, characteristics, and temporal trends of endometrial cancer survivors in the United States.",
       "reported_at": "2026-12-25T02:01:41.296103"
+    },
+    "42789828": {
+      "title": "Daratumumab Plus Bortezomib, Lenalidomide, and Dexamethasone in Newly Diagnosed Multiple Myeloma: Transplant-Ineligible Subgroup Analysis of CEPHEUS.",
+      "reported_at": "2026-12-26T01:58:04.696879"
+    },
+    "43231635": {
+      "title": "Visualizing anti-CD20 antibody-mediated complement activation in chronic lymphocytic leukemia and multiple myeloma.",
+      "reported_at": "2026-12-26T01:58:04.696879"
+    },
+    "42832420": {
+      "title": "Diagnosis and management of chronic lymphocytic leukemia with TP53 loss of function in the novel-agent era.",
+      "reported_at": "2026-12-26T01:58:04.696879"
+    },
+    "42771591": {
+      "title": "Soluble BCMA defines spatial phenotypes and prognosis in newly diagnosed multiple myeloma.",
+      "reported_at": "2026-12-26T01:58:04.696879"
+    },
+    "42685004": {
+      "title": "Multimodal analysis of CD38 in T-cell acute lymphoblastic leukemia identifies combinatorial therapeutic strategies.",
+      "reported_at": "2026-12-26T01:58:04.696879"
     }
   }
 }
