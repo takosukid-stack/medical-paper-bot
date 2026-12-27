@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42371780": {
-      "title": "Dose-Expansion Study of OBI-999, a Globo H-Targeting Antibody-Drug Conjugate, in Patients with Advanced Solid Tumors.",
-      "reported_at": "2026-06-29T22:51:30.615901"
-    },
-    "42331356": {
-      "title": "Trends in colorectal cancer mortality among younger versus older adults in 49 countries.",
-      "reported_at": "2026-06-29T22:51:30.615901"
-    },
-    "42332142": {
-      "title": "Biological aging and generational shifts in early-onset cancer risk.",
-      "reported_at": "2026-06-29T22:51:30.615901"
-    },
-    "42066751": {
-      "title": "An anaerobic pathogen rewires host metabolism to fuel oxidative growth in the inflamed gut.",
-      "reported_at": "2026-06-29T22:51:30.615901"
-    },
-    "42331382": {
-      "title": "IL-10 secretion by CD8 T cells orchestrates early NK cell recruitment and antitumor immunity after anti-VEGFR-2/PD-1 therapy.",
-      "reported_at": "2026-06-29T22:51:30.615901"
-    },
     "42377073": {
       "title": "Camrelizumab, a patinib and radiotherapy in locally advanced, unresectable hepatocellular carcinoma: a phase 2 study.",
       "reported_at": "2026-06-30T23:06:19.885176"
@@ -2747,6 +2727,14 @@
     "42685004": {
       "title": "Multimodal analysis of CD38 in T-cell acute lymphoblastic leukemia identifies combinatorial therapeutic strategies.",
       "reported_at": "2026-12-26T01:58:04.696879"
+    },
+    "43240934": {
+      "title": "Genomic clustering identifies an aggressive subset of myxofibrosarcoma and undifferentiated pleomorphic sarcoma sensitive to combined mTOR and MEK inhibition.",
+      "reported_at": "2026-12-27T01:07:38.836195"
+    },
+    "43233227": {
+      "title": "RAS Pathway Mutations Cooperate in Colonic Tumorigenesis.",
+      "reported_at": "2026-12-27T01:07:38.836195"
     }
   }
 }
