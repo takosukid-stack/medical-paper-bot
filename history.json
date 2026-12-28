@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42377073": {
-      "title": "Camrelizumab, a patinib and radiotherapy in locally advanced, unresectable hepatocellular carcinoma: a phase 2 study.",
-      "reported_at": "2026-06-30T23:06:19.885176"
-    },
-    "42377085": {
-      "title": "A randomized phase 2 study of combination atezolizumab and varlilumab (CDX-1127) with or without cobimetinib in previously-treated unresectable biliary tract cancer.",
-      "reported_at": "2026-06-30T23:06:19.885176"
-    },
-    "42378680": {
-      "title": "Inhibiting PPM1D Perturbs Mitochondrial Integrity to Stimulate cGAS-STING Signaling and Antitumor Immunity.",
-      "reported_at": "2026-06-30T23:06:19.885176"
-    },
-    "42373130": {
-      "title": "Lithocholic acid-activated VDR in macrophages promotes HCC recurrence post-ablation via SOCS3-mediated suppression of CXCL16.",
-      "reported_at": "2026-06-30T23:06:19.885176"
-    },
-    "42345470": {
-      "title": "RIG-I-targeted immunotherapy synergizes with immune checkpoint inhibition in a hepatocellular carcinoma model.",
-      "reported_at": "2026-06-30T23:06:19.885176"
-    },
     "41385444": {
       "title": "Presentation, Management, and Outcomes of Cyst-Associated Pancreatic Cancer Versus Classic Pancreatic Ductal Adenocarcinoma.",
       "reported_at": "2026-07-01T23:07:57.603151"
@@ -2735,6 +2715,18 @@
     "43233227": {
       "title": "RAS Pathway Mutations Cooperate in Colonic Tumorigenesis.",
       "reported_at": "2026-12-27T01:07:38.836195"
+    },
+    "43231606": {
+      "title": "Prediagnostic plasma per- and polyfluoroalkyl substances and colorectal cancer risk by time to diagnosis.",
+      "reported_at": "2026-12-28T01:52:40.207440"
+    },
+    "43241117": {
+      "title": "Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization.",
+      "reported_at": "2026-12-28T01:52:40.207440"
+    },
+    "43219994": {
+      "title": "Fluorescence Labeling of Metastatic Lymph Nodes for Rectal Cancer in Mouse Model Using Humanized Anti-CEA Antibody: Potential for Intraoperative Staging and Fluorescence Guided Surgery.",
+      "reported_at": "2026-12-28T01:52:40.207440"
     }
   }
 }
