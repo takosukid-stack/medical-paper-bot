@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41571044": {
-      "title": "Final overall survival analysis and exploratory biomarker study from JUPITER-06: a randomized phase III trial of toripalimab plus chemotherapy in advanced esophageal squamous-cell carcinoma.",
-      "reported_at": "2026-07-02T23:00:25.353563"
-    },
-    "42081056": {
-      "title": "A phase II trial of ramucirumab and docetaxel as second-line treatment for patients with advanced gastric cancer (HGCSG 1903).",
-      "reported_at": "2026-07-02T23:00:25.353563"
-    },
-    "42068448": {
-      "title": "Exercise-nutrition prehabilitation attenuates lean body mass loss before gastrectomy: a randomized controlled trial.",
-      "reported_at": "2026-07-02T23:00:25.353563"
-    },
-    "42001371": {
-      "title": "Intraperitoneal paclitaxel plus intravenous fluorouracil, leucovorin, oxaliplatin (FOLFOX) and nivolumab for gastric cancer with peritoneal metastasis: results from the IPLUS Phase II study.",
-      "reported_at": "2026-07-02T23:00:25.353563"
-    },
-    "42043496": {
-      "title": "Total versus subtotal gastrectomy following neoadjuvant flot chemotherapy for distal diffuse gastric adenocarcinoma: an international cohort study.",
-      "reported_at": "2026-07-02T23:00:25.353563"
-    },
     "42007996": {
       "title": "ZW191, an FRα-Targeted Topoisomerase 1 Inhibitor ADC with a Differentiated Antitumor Efficacy and Tolerability Profile.",
       "reported_at": "2026-07-03T22:58:39.194172"
@@ -2711,6 +2691,14 @@
     "43233233": {
       "title": "Integration Across Primary Liver Tumors Identifies Clinically Relevant Molecular Subtypes of Hepatocellular Carcinoma (HCC).",
       "reported_at": "2026-12-29T04:05:23.580571"
+    },
+    "43251564": {
+      "title": "Plasma proteome and pancreatic ductal adenocarcinoma risk: a mendelian randomization and observational analysis.",
+      "reported_at": "2026-12-30T02:21:13.982473"
+    },
+    "43245035": {
+      "title": "SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program.",
+      "reported_at": "2026-12-30T02:21:13.982473"
     }
   }
 }
