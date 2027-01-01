@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41980020": {
-      "title": "Updated consensus guidelines for the diagnosis and management of patients with HCL and HCL variant.",
-      "reported_at": "2026-07-04T22:53:00.245194"
-    },
-    "41812214": {
-      "title": "Low- vs standard-dose regimens as induction for pediatric AML: a multicenter, randomized noninferiority trial.",
-      "reported_at": "2026-07-04T22:53:00.245194"
-    },
-    "42044466": {
-      "title": "Circulating Tumor DNA Assessment of Disease Response in Large B-Cell Lymphoma: Lisocabtagene Maraleucel Versus Autologous Stem Cell Transplantation Standard Therapy.",
-      "reported_at": "2026-07-04T22:53:00.245194"
-    },
-    "42318939": {
-      "title": "Selinexor in combination with azacitidine or ruxolitinib in myelodysplastic/myeloproliferative neoplasm overlap syndromes: A multicenter prospective study.",
-      "reported_at": "2026-07-04T22:53:00.245194"
-    },
-    "41843467": {
-      "title": "Immunodeficiency-associated primary CNS lymphomas: an International Primary CNS Lymphoma Collaborative Group study.",
-      "reported_at": "2026-07-04T22:53:00.245194"
-    },
     "41784328": {
       "title": "Neoadjuvant BO-112 and Hypofractionated Radiation Therapy with or without Nivolumab in Soft-Tissue Sarcoma: Preclinical and Phase I Results.",
       "reported_at": "2026-07-05T22:57:25.256942"
@@ -2683,6 +2663,26 @@
     "43253847": {
       "title": "Patient and treatment characteristics across survival scenarios in patients with gastro-oesophageal cancer.",
       "reported_at": "2026-12-31T02:04:47.230118"
+    },
+    "43250535": {
+      "title": "Real-time adaptive MR-Guided Radiotherapy for gynecologic malignancies: clinical outcomes and toxicity.",
+      "reported_at": "2027-01-01T02:21:02.209790"
+    },
+    "43237448": {
+      "title": "Association of prior omentectomy with clinical outcomes of lenvatinib plus pembrolizumab in patients with endometrial cancer.",
+      "reported_at": "2027-01-01T02:21:02.209790"
+    },
+    "43258425": {
+      "title": "Gynecologic care for transgender and gender diverse individuals: a Society of Gynecologic Oncology clinical statement.",
+      "reported_at": "2027-01-01T02:21:02.209790"
+    },
+    "43251137": {
+      "title": "Induction of intratumoral tertiary lymphoid structures via MSC-mediated LTα expression and macrophage depletion: a novel therapeutic strategy for cervical cancer.",
+      "reported_at": "2027-01-01T02:21:02.209790"
+    },
+    "43131764": {
+      "title": "The prognostic value of blood vessel invasion in patients treated for early-stage cervical cancer: A Danish nationwide register-based cohort study.",
+      "reported_at": "2027-01-01T02:21:02.209790"
     }
   }
 }
