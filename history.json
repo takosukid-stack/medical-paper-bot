@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41784328": {
-      "title": "Neoadjuvant BO-112 and Hypofractionated Radiation Therapy with or without Nivolumab in Soft-Tissue Sarcoma: Preclinical and Phase I Results.",
-      "reported_at": "2026-07-05T22:57:25.256942"
-    },
-    "42398968": {
-      "title": "Circumventing Ewing sarcoma tumor microenvironment resistance by IL1RAP CAR-modified TGFβ1-imprinted natural killer cells in combination with IL-15 agonist and anti-GD2 antibody.",
-      "reported_at": "2026-07-05T22:57:25.256942"
-    },
-    "42397226": {
-      "title": "Prevalence, treatment and survival of Malignant Peripheral Nerve Sheath Tumor in the Danish neurofibromatosis type 1 population.",
-      "reported_at": "2026-07-05T22:57:25.256942"
-    },
-    "42386343": {
-      "title": "ENPP3 CAR T cells combined with CD206 modulation suppress adrenocortical carcinoma.",
-      "reported_at": "2026-07-05T22:57:25.256942"
-    },
-    "41711393": {
-      "title": "Endosialin (CD248) Cancer Role and Therapeutics: 33 Years on.",
-      "reported_at": "2026-07-05T22:57:25.256942"
-    },
     "41870279": {
       "title": "The Randomized Phase II ARC-9 Study of Etrumadenant-Based Therapy versus Regorafenib in Patients with Previously Treated Metastatic Colorectal Cancer.",
       "reported_at": "2026-07-06T23:01:53.316149"
@@ -2683,6 +2663,26 @@
     "43131764": {
       "title": "The prognostic value of blood vessel invasion in patients treated for early-stage cervical cancer: A Danish nationwide register-based cohort study.",
       "reported_at": "2027-01-01T02:21:02.209790"
+    },
+    "42814948": {
+      "title": "Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.3.",
+      "reported_at": "2027-01-02T02:21:32.004986"
+    },
+    "43242125": {
+      "title": "Outcomes in patients with B-cell precursor acute lymphoblastic leukemia receiving inotuzumab ozogamicin stratified by cumulative dose.",
+      "reported_at": "2027-01-02T02:21:32.004986"
+    },
+    "43265428": {
+      "title": "Banked Allogeneic CD30.CAR-Modified EBV-Specific T Cells Safely Induce Complete Remissions in CD30+ Lymphoma Patients.",
+      "reported_at": "2027-01-02T02:21:32.004986"
+    },
+    "43265424": {
+      "title": "Dynamic Prognostic Impact and Tumor Biology of Sustained MRD Negativity in High-Risk Multiple Myeloma.",
+      "reported_at": "2027-01-02T02:21:32.004986"
+    },
+    "43256698": {
+      "title": "Impact of somatic single nucleotide variants in pediatric B-cell precursor acute lymphoblastic leukemia.",
+      "reported_at": "2027-01-02T02:21:32.004986"
     }
   }
 }
